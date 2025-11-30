@@ -1,0 +1,2 @@
+adsorption_capacity_mg_g,collector_distance_cm,fiber_diameter_nm,id,initial_concentration_ppb,pH,pfas_removal_percent,pfas_type,polymer,polymer_molecular_weight,porosity_percent,voltage_kV
+900,15,,p31,100,"[4, 6]",,GenX,polyacrylonitrile,150000,,18
